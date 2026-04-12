@@ -1,7 +1,7 @@
 # Markdown to PDF
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://chulothedoggo.github.io/markdown-to-pdf/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://chulothedoggo-dev.github.io/markdown-to-pdf/)
 [![Ko-fi](https://img.shields.io/badge/Support%20me%20on-Ko--fi-FF5E5B?style=flat&logo=ko-fi)](https://ko-fi.com/chulothedoggo)
 
 A browser-based Markdown to PDF converter built with Vue 3.
@@ -38,7 +38,7 @@ Vue 3 · Marked · DOMPurify · html2canvas · jsPDF · Tailwind CSS
 npm run build
 ```
 
-Output goes to `dist/` — deploy to any static host. Pushes to `main` are automatically deployed to GitHub Pages via CI.
+Output goes to `dist/` — deploy to any static host. Pushes to `master` are automatically deployed to GitHub Pages via CI.
 
 ## 🤝 Contributing
 
